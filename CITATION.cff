@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use these notebooks or data, please cite this work."
+title: "Computer code for the root stratum census"
+authors:
+  - family-names: Engel
+    given-names: Philip
+  - family-names: Looijenga
+    given-names: Eduard
+type: software
+abstract: "Ancillary files for Allcock's Monstrous Proposal. Five SageMath notebooks compute the census of root loci, incidences, Baily–Borel cusps, divisor orders and affine filtration."
+license: CC-BY-4.0
+repository-code: "https://github.com/philip-engel/monstrous_proposal"
